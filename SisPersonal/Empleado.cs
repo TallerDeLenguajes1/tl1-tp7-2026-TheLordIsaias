@@ -76,7 +76,7 @@ namespace EspacioEmpleado
             double adicional = 0;
             if(antiguedad < 20)
             {
-                adicional += SueldoBase * (antiguedad/100);
+                adicional += SueldoBase * (antiguedad/100.0);
             }
             else
             {

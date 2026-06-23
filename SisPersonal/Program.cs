@@ -17,6 +17,20 @@ for (int i = 0; i < 3; i++)
     montoTotalSueldos += empleados[i].Salario();
 }
 
+int clave = 0;
+int faltaJubilacion = 65;
+
+for(int i = 0; i < 3; i++)
+{
+    if(faltaJubilacion > empleados[i].FaltaJubilacion())
+    {
+        faltaJubilacion = empleados[i].FaltaJubilacion();
+        clave = i;
+    }
+}
+
+
+
 Console.WriteLine($"El monto Total de los Sueldos a pagar {montoTotalSueldos}");
 
-
+Console.WriteLine($"Nombre: {empleados[clave].Nombre}, {empleados[clave].Apellido}. Edad: {empleados[clave].Edad()}. Antiguedad: {empleados[clave].Antiguedad()}. Años para jubilarse: {empleados[clave].FaltaJubilacion()}");
